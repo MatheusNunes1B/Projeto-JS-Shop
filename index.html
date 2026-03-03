@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Checkout Inteligente</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-100 min-h-screen flex items-center justify-center p-6">
+
+  <div class="bg-white shadow-xl rounded-2xl p-8 w-full max-w-xl">
+
+    <h1 class="text-2xl font-bold text-center text-gray-800 mb-6">
+      Checkout Inteligente
+    </h1>
+
+    <form id="formCheckout" class="space-y-4">
+
+      <div>
+        <label class="block text-gray-700 font-medium mb-1">
+          Preço do Produto
+        </label>
+        <input 
+          type="text" 
+          id="inputPreco"
+          placeholder="Ex: 125.50"
+          class="w-full border rounded-lg p-2 focus:ring-2 focus:ring-blue-400 outline-none"
+          required
+        >
+      </div>
+
+      <div>
+        <label class="block text-gray-700 font-medium mb-1">
+          Quantidade
+        </label>
+        <input 
+          type="text" 
+          id="inputQtd"
+          placeholder="Ex: 3"
+          class="w-full border rounded-lg p-2 focus:ring-2 focus:ring-blue-400 outline-none"
+          required
+        >
+      </div>
+
+      <div class="flex items-center gap-2">
+        <input 
+          type="checkbox" 
+          id="inputCupom"
+          class="w-4 h-4"
+        >
+        <label class="text-gray-700">
+          Aplicar cupom de 10% de desconto
+        </label>
+      </div>
+
+      <button 
+        type="submit"
+        class="w-full bg-blue-600 text-white py-2 rounded-lg hover:bg-blue-700 transition"
+      >
+        Calcular
+      </button>
+
+    </form>
+
+    <!-- Resultado -->
+    <div id="resultado" class="mt-6 hidden">
+
+      <h2 class="text-lg font-semibold text-gray-700 border-b pb-2 mb-3">
+        Resultado
+      </h2>
+
+      <p class="mb-2">
+        Subtotal:
+        <span id="subtotal" class="font-semibold text-gray-800"></span>
+      </p>
+
+      <p class="text-xl font-bold text-green-600">
+        Valor Final:
+        <span id="total"></span>
+      </p>
+
+    </div>
+
+  </div>
+
+  <script src="index.js"></script>
+
+</body>
+</html>
